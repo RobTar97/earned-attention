@@ -93,6 +93,21 @@ On 2026-11-26 the user supplied *The Non-Ad Hook & Scripting Playbook*. [Utility
 
 The playbook's numerical performance thresholds, prescribed edit timings, mandatory keyword repetition, causal neuroscience claims, and commercial bypass framing are source assertions. Verify exact empirical and placement claims separately when a task needs them. Treat feed-native delivery as a presentation choice and preserve the real commercial relationship.
 
+## Supplied five-step short-form writing excerpt
+
+On 2026-11-30, the user supplied a pasted short-form writing excerpt organized around Stop, Stay, Feel, Finish, and Send. The paste had no byline or source URL. Tuan Le’s published video discusses a related framework and overlapping case material. The excerpt’s exact authorship and case figures remain unconfirmed. [Related creator video](https://www.youtube.com/watch?v=KkK-Y7GiQ2o)
+
+[Recognizable formats, story payoffs, and sharing](story-format-and-sharing.md) adapts the editorial decisions into an original guide and worked example. Use the reported brand stories as creative anecdotes. Support any numerical performance claims with independently checked account data. Treat early orientation, earned surprise, intermediate payoffs, and shareability as hypotheses to test on the actual material.
+
+### Primary-source checks for the five-step excerpt
+
+Checked 2026-11-30. These sources describe the original research settings. Applying them to short-form creative is an editorial inference.
+
+- Zajonc (1968) studied repeated exposure and attitudes, including experiments with words and symbols. The tested outcome was how people evaluated stimuli. Format familiarity in a social feed is a separate creative hypothesis. [Attitudinal Effects of Mere Exposure](https://web.mit.edu/curhan/www/docs/Articles/biases/9_J_Personality_Social_Psychology_1_%28Zajonc%29.pdf)
+- Loewenstein (1994) proposed the information-gap account of curiosity. Use it to frame a specific gap the viewer can understand. Decide when to give a clue or answer from the story and its proof. [The Psychology of Curiosity](https://www.cmu.edu/dietrich/sds/docs/loewenstein/PsychofCuriosity.pdf)
+- Green and Brock (2000) studied absorption in written stories and relationships with story-consistent beliefs and evaluations. The guide applies the idea by giving viewers a concrete goal and outcome they can picture. [The Role of Transportation in the Persuasiveness of Public Narratives](https://pubmed.ncbi.nlm.nih.gov/11079236/)
+- Berger and Milkman (2012) studied sharing of New York Times articles and ran related experiments. Emotion and practical usefulness informed their account of sharing. The guide turns this into a prompt about who would receive the clip and what they would get from it. [What Makes Online Content Viral?](https://journals.sagepub.com/doi/10.1509/jmr.10.0353)
+
 ## Coverage map
 
 | Source contribution | Where it becomes actionable |

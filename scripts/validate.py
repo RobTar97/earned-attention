@@ -63,7 +63,7 @@ expected_refs = ['psychology-brand.md', 'hooks-copy.md', 'video-production.md',
                  'commercial-learning.md', 'guided-intake.md', 'short-form-hooks.md', 'hook-library.md',
                  'storytelling-hooks.md', 'footage-first.md', 'project-brand-voice.md',
                  'utility-led-scripting.md', 'utility-led-worked-example.md', 'psychology-reframes.md',
-                 'shorts-story-examples.md']
+                 'shorts-story-examples.md', 'story-format-and-sharing.md']
 for name in expected_refs:
     check((SKILL / 'references' / name).is_file(), f'Missing reference: {name}')
 
