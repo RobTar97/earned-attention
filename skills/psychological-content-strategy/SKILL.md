@@ -4,7 +4,7 @@ license: MIT
 metadata:
   author: RobTar97
   version: "1.0.0"
-description: "Research, write, and audit video and marketing creative using customer evidence, visible proof, meaningful progression, and natural voice. Use for guided creative starts, format and style ideas, short videos, poster and carousel briefs, TikTok, Instagram Reels, YouTube Shorts, educational videos, product demos, short-form ads, hooks, catchcopy, captions, CTAs, timed scripts, storyboards, retention audits, and content plans. Also use for review/comment analysis, buying-trigger research, angle banks, claim registers, project voice cards, shootability checks, lead-quality diagnosis, contribution limits, and reusable creative learning records. Preserve copy-only scope, specialist depth, requested coaching or drafting, and brand-versus-sales objectives. Deliver usable creative and bounded tests; never invent customer claims, research, metrics, or guaranteed virality. Media production uses separate tools when requested."
+description: "Research, write, and audit video and marketing creative using customer evidence, visible proof, meaningful progression, and natural voice. Use for guided creative starts, format and style ideas, story direction, dialogue and setting choices, short videos, poster and carousel briefs, TikTok, Instagram Reels, YouTube Shorts, educational videos, product demos, short-form ads, hooks, catchcopy, captions, CTAs, timed scripts, storyboards, retention audits, and content plans. Also use for review/comment analysis, buying-trigger research, angle banks, claim registers, project voice cards, shootability checks, lead-quality diagnosis, contribution limits, and reusable creative learning records. Preserve copy-only scope, specialist depth, requested coaching or drafting, and brand-versus-sales objectives. Deliver usable creative and bounded tests; never invent customer claims, research, metrics, or guaranteed virality. Media production uses separate tools when requested."
 ---
 
 # Psychological Content Strategy
@@ -113,6 +113,8 @@ For complete story examples, see [Shorts scripts with animated storyboards](refe
 Recommend an angle with a one-sentence reason and test its promise against the actual payoff. Let an explicit hook-first or step-by-step user choose before drafting; otherwise select and deliver the requested artifact without an approval pause. Remove greetings, generic superlatives, irrelevant shock, and empty requests to wait.
 
 ### 4. Design progression and payoff
+
+When a brief or selected hook needs a scene, the user wants dialogue or setting options, or several hook options would lead to the same video, read [story direction, dialogue, and setting](references/story-direction.md). Match the speaker and setting to an observable turn, map essential shots to existing, derived, or new assets, and name the proof that pays off the opening. Keep the selected hook and deliver a requested full script without a second menu unless the user wants to compare directions first.
 
 Use **attention → orientation → tension → progress → payoff → action** as a flexible sequence. A result-first demonstration can show part of the payoff immediately, then explain how to achieve it.
 

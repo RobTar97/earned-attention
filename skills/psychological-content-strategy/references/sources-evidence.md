@@ -108,6 +108,10 @@ Checked 2026-11-30. These sources describe the original research settings. Apply
 - Green and Brock (2000) studied absorption in written stories and relationships with story-consistent beliefs and evaluations. The guide applies the idea by giving viewers a concrete goal and outcome they can picture. [The Role of Transportation in the Persuasiveness of Public Narratives](https://pubmed.ncbi.nlm.nih.gov/11079236/)
 - Berger and Milkman (2012) studied sharing of New York Times articles and ran related experiments. Emotion and practical usefulness informed their account of sharing. The guide turns this into a prompt about who would receive the clip and what they would get from it. [What Makes Online Content Viral?](https://journals.sagepub.com/doi/10.1509/jmr.10.0353)
 
+## Supplied storytelling, dialogue, and setting brief
+
+The user supplied a research brief and draft workflow for selecting a scene after the opening is decided. [Story direction, dialogue, and setting](story-direction.md) adapts its story, speaker, and setting choices, asset checks, dialogue functions, and observable turns. Use these as editorial tools. Judge the choices against the brief and production assets, and confirm dialogue timing through the intended delivery.
+
 ## Coverage map
 
 | Source contribution | Where it becomes actionable |

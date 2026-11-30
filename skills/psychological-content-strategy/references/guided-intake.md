@@ -87,6 +87,8 @@ Offer one targeted revision after the artifact when appropriate: change the tone
 
 ### Turn the choice into a draft
 
+For a video that still needs a scene, use [story direction, dialogue, and setting](story-direction.md) to decide who speaks, what the setting contributes, and what visibly changes. Carry the selected opening and promise into the draft.
+
 | Format | Usable handoff |
 |---|---|
 | Short video | A timed script with the opening and first frame, shot or edit cues, on-screen copy, visible payoff, and a next step when useful. Anchor any available footage to a source clip, still, or described action. |
