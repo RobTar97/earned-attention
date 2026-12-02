@@ -161,6 +161,8 @@ For feeds, prioritize the opening frame; for profile, search, and discovery surf
 
 ### 7. Audit and propose the next test
 
+For a rough cut, timed storyboard, or existing video the user wants to test for comprehension, spoken delivery, or next-action recall, use [first-view testing](references/first-view-testing.md). Record what viewers understood after one uninterrupted watch before replay or prompted questions. Check dialogue against the picture and turn each useful finding into one proposed edit. When working from a script or without participant responses, report an editorial check or a test plan with the evidence available.
+
 Check: identifiable relevance; credible promise; early proof; meaningful progression; complete payoff; feasible timing; accurate copy/captions; legible layout; intelligible audio; truthful claims; appropriate brand cue; one coherent next step.
 
 For an audit, rank fixes by likely impact: concept/audience fit → hook/body alignment → proof/payoff → pacing/comprehension → CTA → cosmetic polish. Use the [opening review](references/short-form-hooks.md#review-the-hook-before-filming) for an audit focused on the hook. Use this form:

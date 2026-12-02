@@ -139,6 +139,8 @@ Use licensed music or verified platform-cleared commercial audio for the intende
 5. **Copy/accessibility pass:** proofread captions; reduce clutter; check phone-scale readability and UI overlap.
 6. **Playback pass:** watch with sound, muted, and audio-only where appropriate. Confirm voice and visual explanation support the same story.
 
+When a rough-cut review needs viewer evidence or a recorded dialogue check, use [first-view testing](first-view-testing.md). Keep unaided notes, replay observations, and timed delivery separate so each finding leads to a specific edit.
+
 ## Final handoff checklist
 
 - First frame makes the subject, result, conflict, or useful action understandable.

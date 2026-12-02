@@ -99,6 +99,7 @@ The agent starts with [SKILL.md](../skills/psychological-content-strategy/SKILL.
 | Reference | Use it for |
 |---|---|
 | [Analytics and testing](../skills/psychological-content-strategy/references/analytics-testing.md) | Interpret retention and paid metrics, then design a test |
+| [First-view testing](../skills/psychological-content-strategy/references/first-view-testing.md) | Check a rough cut for story comprehension, spoken delivery, and next-action recall before publishing |
 | [Commercial learning](../skills/psychological-content-strategy/references/commercial-learning.md) | Diagnose qualified leads and record lessons with their context |
 | [Sources and evidence](../skills/psychological-content-strategy/references/sources-evidence.md) | Check provenance, primary sources, and claim limits |
 

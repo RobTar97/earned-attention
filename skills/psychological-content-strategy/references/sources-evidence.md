@@ -112,6 +112,16 @@ Checked 2026-11-30. These sources describe the original research settings. Apply
 
 The user supplied a research brief and draft workflow for selecting a scene after the opening is decided. [Story direction, dialogue, and setting](story-direction.md) adapts its story, speaker, and setting choices, asset checks, dialogue functions, and observable turns. Use these as editorial tools. Judge the choices against the brief and production assets, and confirm dialogue timing through the intended delivery.
 
+## Supplied first-view testing brief
+
+The user supplied a nine-page PDF containing a short-video pretesting proposal and a worked case with hypothetical viewer responses. [First-view testing and spoken dialogue review](first-view-testing.md) adapts its viewing sequence, recall coding, dialogue check, and revision loop. The PDF is fingerprinted in the [manifest](source-manifest.json). Use the proposal as editorial guidance and label the scope of actual viewer or speaker evidence separately. Choose sample size and caption timing for the test and material at hand.
+
+Source checks on 2026-12-02 corroborate the question order and moderation principles. The one-watch rough-cut protocol applies them to this task:
+
+- Pechmann and Andrews describe moving from open questions to narrower questions and separating different stages of ad testing. [Copy Test Methods to Pretest Advertisements](https://www.ftc.gov/system/files/attachments/putting-disclosures-test-materials/pechmann_and_andrews_2010_copy_test_methods.pdf)
+- The GOV.UK guidance recommends likely users and neutral task instructions. This short-video protocol asks viewers to speak after uninterrupted playback. [Using moderated usability testing](https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing)
+- The CDC guide recommends identifying the intended audience and action, then pretesting the material and revising from feedback. [CDC Clear Communication Index](https://stacks.cdc.gov/view/cdc/21459/cdc_21459_DS1.pdf#page=5)
+
 ## Coverage map
 
 | Source contribution | Where it becomes actionable |

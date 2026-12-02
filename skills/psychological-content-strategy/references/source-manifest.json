@@ -254,6 +254,14 @@
           "sha256": "dd55a18add4c33f096fe254412ae0a19d565ad6343a18232d9763272569dee55"
         }
       ]
+    },
+    {
+      "filename": "# Research brief — First-view testing for short-fo.pdf",
+      "type": "supplied-research-brief",
+      "bytes": 601480,
+      "sha256": "b395eff2559c1993e57f3ec364aa5f69cb27fce0ae96f1267d406d6f04a426c9",
+      "adapted_references": ["first-view-testing.md"],
+      "inspection_scope": "Text extracted from nine pages. The supplied responses are hypothetical."
     }
   ]
 }
